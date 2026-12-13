@@ -1,0 +1,17 @@
+{
+  "dependencies": {
+    "axios": "^0.21.1",
+    "discord.js": "^13.1.0",
+    "dotenv": "^10.0.0",
+    "gcommands": "^6.2.6"
+  },
+  "name": "dusler-gezegeni-destek-botu",
+  "version": "1.0.0",
+  "description": "Discord.js v13 + GCommands tabanlı, butonlu destek talebi (ticket) yönetim botu.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Umutcan Yılmaz <contact@umutcanyilmaz.com>",
+  "license": "MIT"
+}
